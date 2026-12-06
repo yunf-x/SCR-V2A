@@ -2,11 +2,8 @@
 
 # Semantic-Critical Regions for Video-to-Audio Generation
 
-**ACM Multimedia Asia 2026**
-
-**Yun Fang**, Wei Guo, Zhuonan Liang, Heng Wang, Weidong Cai
-
-The University of Sydney
+Yun Fang, Wei Guo, Zhuonan Liang, Heng Wang, Weidong Cai  
+*The University of Sydney · ACM Multimedia Asia 2026*
 
 [![arXiv](https://img.shields.io/badge/arXiv-2610.23021-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.23021)
 ![Project Page](https://img.shields.io/badge/Project_Page-Coming_Soon-lightgrey?style=flat-square)
